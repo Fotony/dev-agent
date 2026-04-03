@@ -1,0 +1,20 @@
+{
+  "title": "Flint Research Analysis",
+  "last_updated": "2026-04-03T22:45:00+03:00",
+  "summary": "Геополитическая напряжённость в регионе Персидского залива остаётся на среднем уровне. Рекомендация: мониторить цены на нефть, избегать leveraged позиций в краткосрочной перспективе.",
+  "key_points": [
+    "Iran alert level стабильный (45/100) — без эскалации",
+    "Нефть Brent в диапазоне $73-78 — consolidation phase",
+    "FOMC через 26 дней — historical volatility +15-20% ожидаема",
+    "BTC корреляция с tech stocks остаётся высокой (0.72)",
+    "Золото показывает силу как safe-haven актив на фоне неопределённости"
+  ],
+  "risk_level": "Medium",
+  "confidence": 0.78,
+  "sources": [
+    "Geopolitical risk index",
+    "Oil market analysis",
+    "Federal Reserve calendar",
+    "Crypto-market correlation study"
+  ]
+}

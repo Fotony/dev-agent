@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-04-03T23:11:57.954567+03:00",
+  "system": {
+    "vpn": {
+      "status": "connected",
+      "name": "AdGuard VPN"
+    },
+    "gateway": {
+      "status": "healthy",
+      "uptime_hours": 47.5,
+      "http_code": 200
+    },
+    "cron": {
+      "active": 22,
+      "errors": 0
+    },
+    "database": {
+      "status": "connected",
+      "size_gb": 2.4
+    }
+  },
+  "crypto": {
+    "bitcoin": {
+      "symbol": "BTC",
+      "price_usd": 66882,
+      "change_24h": -0.014736414716219557,
+      "high_24h": 0,
+      "low_24h": 0
+    },
+    "ethereum": {
+      "symbol": "ETH",
+      "price_usd": 2053.17,
+      "change_24h": -0.6622043538463587,
+      "high_24h": 0,
+      "low_24h": 0
+    },
+    "solana": {
+      "symbol": "SOL",
+      "price_usd": 80.23,
+      "change_24h": 1.6358940491412781,
+      "high_24h": 0,
+      "low_24h": 0
+    }
+  },
+  "defi": {
+    "aave": {
+      "platform": "Aave V3",
+      "network": "Arbitrum",
+      "health_factor": 1.85,
+      "collateral_usd": 50000,
+      "borrowed_usd": 25000,
+      "ltv": 50.0,
+      "assets": "BTC + ETH",
+      "borrow_asset": "USDC"
+    },
+    "jupiter": {
+      "platform": "Jupiter Lend",
+      "network": "Solana",
+      "health_factor": 2.1,
+      "collateral_usd": 30000,
+      "borrowed_usd": 12000,
+      "ltv": 40.0,
+      "assets": "JLP",
+      "borrow_asset": "USDC"
+    }
+  },
+  "geopolitics": {
+    "gold": {
+      "price_usd": 2345.67,
+      "unit": "oz",
+      "change_pct": 1.2
+    },
+    "oil_brent": {
+      "price_usd": 75.32,
+      "unit": "bbl",
+      "change_pct": -0.5
+    },
+    "usd_rub": 80.260774,
+    "m2_supply": {
+      "value_trillions": 21.5,
+      "yoy_pct": 5.2
+    },
+    "fear_greed": {
+      "value": 9,
+      "label": "Extreme Fear"
+    },
+    "iran_alert": {
+      "level": "Elevated",
+      "score": 45,
+      "max_score": 100
+    }
+  },
+  "fomc": {
+    "next_meeting": "2026-04-29",
+    "days_until": 26,
+    "countdown": "26d 14:23:45",
+    "upcoming": [
+      "Apr 29",
+      "May 5-6",
+      "Jun 16-17",
+      "Jul 28-29",
+      "Sep 15-16"
+    ]
+  },
+  "gnk": {
+    "price_usd": 0.73,
+    "change_24h": -2.1,
+    "market_cap_m": 73,
+    "volume_24h_m": 1.2,
+    "target_entry": 0.6,
+    "progress_to_target_pct": 82
+  },
+  "flint_insights": {
+    "title": "Flint Research Analysis",
+    "last_updated": "2026-04-03T22:45:00+03:00",
+    "summary": "\u0413\u0435\u043e\u043f\u043e\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043d\u0430\u043f\u0440\u044f\u0436\u0451\u043d\u043d\u043e\u0441\u0442\u044c \u0432 \u0440\u0435\u0433\u0438\u043e\u043d\u0435 \u041f\u0435\u0440\u0441\u0438\u0434\u0441\u043a\u043e\u0433\u043e \u0437\u0430\u043b\u0438\u0432\u0430 \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u043d\u0430 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u0443\u0440\u043e\u0432\u043d\u0435. \u0420\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u044f: \u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0438\u0442\u044c \u0446\u0435\u043d\u044b \u043d\u0430 \u043d\u0435\u0444\u0442\u044c, \u0438\u0437\u0431\u0435\u0433\u0430\u0442\u044c leveraged \u043f\u043e\u0437\u0438\u0446\u0438\u0439 \u0432 \u043a\u0440\u0430\u0442\u043a\u043e\u0441\u0440\u043e\u0447\u043d\u043e\u0439 \u043f\u0435\u0440\u0441\u043f\u0435\u043a\u0442\u0438\u0432\u0435.",
+    "key_points": [
+      "Iran alert level \u0441\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u044b\u0439 (45/100) \u2014 \u0431\u0435\u0437 \u044d\u0441\u043a\u0430\u043b\u0430\u0446\u0438\u0438",
+      "\u041d\u0435\u0444\u0442\u044c Brent \u0432 \u0434\u0438\u0430\u043f\u0430\u0437\u043e\u043d\u0435 $73-78 \u2014 consolidation phase",
+      "FOMC \u0447\u0435\u0440\u0435\u0437 26 \u0434\u043d\u0435\u0439 \u2014 historical volatility +15-20% \u043e\u0436\u0438\u0434\u0430\u0435\u043c\u0430",
+      "BTC \u043a\u043e\u0440\u0440\u0435\u043b\u044f\u0446\u0438\u044f \u0441 tech stocks \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0432\u044b\u0441\u043e\u043a\u043e\u0439 (0.72)",
+      "\u0417\u043e\u043b\u043e\u0442\u043e \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u0441\u0438\u043b\u0443 \u043a\u0430\u043a safe-haven \u0430\u043a\u0442\u0438\u0432 \u043d\u0430 \u0444\u043e\u043d\u0435 \u043d\u0435\u043e\u043f\u0440\u0435\u0434\u0435\u043b\u0451\u043d\u043d\u043e\u0441\u0442\u0438"
+    ],
+    "risk_level": "Medium",
+    "confidence": 0.78,
+    "sources": [
+      "Geopolitical risk index",
+      "Oil market analysis",
+      "Federal Reserve calendar",
+      "Crypto-market correlation study"
+    ]
+  }
+}
