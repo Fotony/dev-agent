@@ -82,14 +82,14 @@
         }
         .ticker {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 13px;
-            line-height: 1.8;
+            font-size: 12px;
+            line-height: 1.7;
         }
         .ticker-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 4px 0;
+            padding: 3px 0;
             border-bottom: 1px solid rgba(30, 42, 58, 0.4);
         }
         .ticker-row:last-child { border-bottom: none; }
@@ -261,6 +261,7 @@
         function renderCrypto(data) {
             const crypto = data.crypto;
             const gnk = data.gnk;
+            const GNK_TARGET = 0.60;
             
             let html = '';
             ['bitcoin', 'ethereum', 'solana'].forEach(key => {
@@ -270,7 +271,7 @@
                     <div class="ticker-row">
                         <div>
                             <span style="font-weight: 600; color: #e6edf3;">${c.symbol}</span>
-                            <span style="color: #6e7681; margin-left: 6px;">${c.symbol === 'BTC' ? '₿' : c.symbol === 'ETH' ? 'Ξ' : 'SOL'}</span>
+                            <span style="color: #6e7681; margin-left: 6px;">${c.symbol === 'BTC' ? '₿' : c.symbol === 'ETH' ? 'Ξ' : '◎'}</span>
                         </div>
                         <div style="text-align: right;">
                             <div class="price" style="color: #e6edf3;">${formatPrice(c.price_usd)}</div>
@@ -280,16 +281,22 @@
                 `;
             });
             
+            // GNK с умной подсветкой цены
             if (gnk && gnk.price_usd) {
+                const isBelowTarget = gnk.price_usd < GNK_TARGET;
+                const gnkColor = isBelowTarget ? '#3fb950' : '#d29922';
+                const targetStatus = isBelowTarget ? '✓ BUY' : '⏳ WAIT';
+                const targetColor = isBelowTarget ? '#3fb950' : '#d29922';
+                
                 html += `
-                    <div class="ticker-row" style="border-top: 1px solid #1e2a3a; margin-top: 4px; padding-top: 8px;">
+                    <div class="ticker-row" style="border-top: 1px solid #1e2a3a; margin-top: 4px; padding-top: 6px;">
                         <div>
-                            <span style="font-weight: 600; color: #bc8cff;">GNK</span>
-                            <span style="color: #6e7681; margin-left: 6px; font-size: 10px;">Target: $0.60</span>
+                            <span style="font-weight: 600; color: ${gnkColor};">GNK</span>
+                            <span style="color: ${targetColor}; margin-left: 6px; font-size: 9px; font-weight: 600;">${targetStatus} &lt;$${GNK_TARGET.toFixed(2)}</span>
                         </div>
                         <div style="text-align: right;">
-                            <div class="price" style="color: #bc8cff;">${formatPrice(gnk.price_usd, 3)}</div>
-                            <div style="font-size: 10px;">${formatChange(gnk.change_24h)}</div>
+                            <div class="price" style="color: ${gnkColor}; font-size: 14px;">${formatPrice(gnk.price_usd, 3)}</div>
+                            <div style="font-size: 10px; color: #6e7681;">${formatChange(gnk.change_24h)}</div>
                         </div>
                     </div>
                 `;
